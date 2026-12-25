@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TORQ MOTORS — stand de motas e equipamento" />
+    <title>TORQ MOTORS | Stand de motas</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body class="home-page">
+    <header class="topbar">
+      <a class="brand brand-image" href="/" aria-label="TORQ MOTORS, página inicial"><img class="brand-logo" src="/logo-torq-motors.svg" alt="TORQ MOTORS" /></a>
+      <nav aria-label="Navegação principal"><a href="/showroom.html">Showroom</a><a href="#produtos">Destaques</a><a href="#sobre">O stand</a></nav>
+      <button class="cart-button" id="cart-button" type="button" aria-label="Ver cesto">Cesto <span id="cart-count">0</span></button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div><p class="eyebrow">DUAS RODAS. LIBERDADE SEM FIM.</p><h1>A próxima viagem<br />começa aqui.</h1><p>Descubra a mota certa para o seu próximo caminho.</p><a class="primary-link" href="#produtos">Explorar motas <span aria-hidden="true">→</span></a></div>
+        <div class="hero-shape"><img src="/logo-torq-motors.svg" alt="Logo TORQ MOTORS" /></div>
+      </section>
+
+      <section class="catalog" id="produtos">
+        <div class="section-heading"><div><p class="eyebrow">ESCOLHIDAS PARA SI</p><h2>Motas em destaque</h2></div><p id="status" role="status">A carregar motas…</p></div>
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="about" id="sobre"><p class="eyebrow">O STAND</p><h2>Mais do que motas.<br />O início de cada aventura.</h2><p>Encontre a sua próxima companheira de estrada e prepare-se para partir.</p></section>
+    </main>
+
+    <footer><a class="brand brand-image" href="/" aria-label="TORQ MOTORS, página inicial"><img class="brand-logo" src="/logo-torq-motors.svg" alt="TORQ MOTORS" /></a><p>O seu próximo destino começa aqui.</p></footer>
+
+    <dialog id="cart-dialog" aria-labelledby="cart-title">
+      <div class="dialog-header"><div><p class="eyebrow">A SUA SELEÇÃO</p><h2 id="cart-title">Cesto</h2></div><button id="close-cart" class="icon-button" type="button" aria-label="Fechar cesto">×</button></div>
+      <div id="cart-items" class="cart-items"></div>
+      <p class="cart-total">Total <strong id="cart-total">0,00 €</strong></p>
+      <form id="checkout-form" class="checkout-form">
+        <label>O seu nome<input name="name" autocomplete="name" required /></label>
+        <label>O seu endereço de e-mail<input name="email" type="email" autocomplete="email" required /></label>
+        <button class="primary-button" type="submit">Encomendar</button>
+        <p id="checkout-status" role="status"></p>
+      </form>
+    </dialog>
+  </body>
+</html>

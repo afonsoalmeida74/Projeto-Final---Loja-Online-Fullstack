@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">TORQ MOTORS</title>
+  <rect width="512" height="512" fill="#fff"/>
+  <g stroke="none">
+    <path fill="#080808" d="M147 167C89 146 40 114 4 77c22 50 58 86 110 110l-15 17c-32-8-62-23-90-45 26 39 61 64 105 76l20 20c-31-5-61-17-88-35 31 43 68 67 119 76l29 42-11-69-27-48 12-29z"/>
+    <path fill="#ed1c24" d="M121 205c-34-8-67-22-99-45 25 35 58 56 99 68l16 16c-31-5-61-17-88-35 28 38 62 58 104 67l-10-25-20-24z"/>
+    <path fill="#080808" d="M130 236c-32-5-62-17-89-35 31 43 68 67 119 76l18 25-8-38-16-18z"/>
+    <path fill="#080808" d="M365 167c58-21 107-53 143-90-22 50-58 86-110 110l15 17c32-8 62-23 90-45-26 39-61 64-105 76l-20 20c31-5 61-17 88-35-31 43-68 67-119 76l-29 42 11-69 27-48-12-29z"/>
+    <path fill="#ed1c24" d="M391 205c34-8 67-22 99-45-25 35-58 56-99 68l-16 16c31-5 61-17 88-35-28 38-62 58-104 67l10-25 20-24z"/>
+    <path fill="#080808" d="M382 236c32-5 62-17 89-35-31 43-68 67-119 76l-18 25 8-38 16-18z"/>
+  </g>
+  <path d="M184 164Q256 129 328 164v79c0 52-28 83-72 101-44-18-72-49-72-101z" fill="#fff" stroke="#ed1c24" stroke-width="10"/>
+  <g fill="#080808" font-family="Arial,sans-serif" font-weight="900" text-anchor="middle">
+    <text x="256" y="207" font-size="42">T</text>
+    <text x="256" y="252" font-size="42">O</text>
+    <text x="256" y="297" font-size="42">RQ</text>
+  </g>
+  <text x="256" y="365" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="3" fill="#ed1c24">TORQ MOTORS</text>
+</svg>

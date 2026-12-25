@@ -1,0 +1,9 @@
+import { Router } from 'express';
+import { authController, orderController, productController, userController } from './controllers.js';
+import { requireAuth, requireRole } from './middleware/auth.js';
+
+const auth=Router();auth.post('/register',authController.register);auth.post('/login',authController.login);auth.get('/me',requireAuth,authController.me);auth.patch('/me',requireAuth,authController.update);
+const products=Router();products.get('/',productController.list);products.get('/categories',productController.categories);products.get('/mine',requireAuth,requireRole('seller'),productController.mine);products.post('/upload',requireAuth,requireRole('seller'),productController.uploadImage);products.post('/',requireAuth,requireRole('seller'),productController.create);products.get('/:id',productController.detail);products.patch('/:id',requireAuth,requireRole('seller'),productController.update);products.delete('/:id',requireAuth,requireRole('seller'),productController.remove);
+const orders=Router();orders.post('/',requireAuth,requireRole('buyer'),orderController.checkout);orders.get('/mine',requireAuth,requireRole('buyer'),orderController.buyerHistory);orders.get('/seller',requireAuth,requireRole('seller'),orderController.sellerHistory);orders.patch('/:id/status',requireAuth,requireRole('seller'),orderController.updateStatus);
+const users=Router();users.get('/me',requireAuth,userController.profile);users.patch('/me',requireAuth,userController.update);users.get('/favorites',requireAuth,userController.favorites);users.post('/favorites/:id',requireAuth,userController.addFavorite);users.delete('/favorites/:id',requireAuth,userController.removeFavorite);
+export const apiRouter=Router();apiRouter.use('/auth',auth);apiRouter.use('/products',products);apiRouter.use('/orders',orders);apiRouter.use('/users',users);apiRouter.get('/health',(_req,res)=>res.json({status:'ok'}));
